@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>ScreenDeal – E-Mail bestätigt</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>ScreenDeal</h1>
+<div id="ok">
+<h2>Deine E-Mail-Adresse ist bestätigt</h2>
+<p>Dein Eltern-Konto ist jetzt aktiv. Öffne die ScreenDeal-App und melde dich mit deiner E-Mail-Adresse und deinem Passwort an.</p>
+<p>Du kannst diese Seite schließen.</p>
+</div>
+<div id="fehler" hidden>
+<h2>Der Bestätigungslink funktioniert nicht mehr</h2>
+<p>Der Link ist abgelaufen oder wurde schon benutzt. Versuch, dich in der ScreenDeal-App anzumelden – ist dein Konto schon bestätigt, klappt das. Sonst registriere dich in der App erneut; du bekommst dann eine neue E-Mail.</p>
+<p>Hilfe: <a href="mailto:screendeal.software@gmail.com">screendeal.software@gmail.com</a></p>
+</div>
+<p class="meta"><a href="index.html">ScreenDeal</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="impressum.html">Impressum</a></p>
+</main>
+<script>
+// Der Server hängt Anmeldedaten oder einen Fehler an die Adresse (#…). Die Seite liest nur, ob ein Fehler gemeldet wurde,
+// und entfernt den Anhang danach aus der Adresszeile und dem Verlauf. Nichts wird gespeichert oder verschickt.
+(function () {
+  var h = location.hash + "&" + location.search;
+  if (/(^|[#&?])error(_code|_description)?=/.test(h)) {
+    document.getElementById("ok").hidden = true;
+    document.getElementById("fehler").hidden = false;
+  }
+  if (location.hash || location.search) history.replaceState(null, "", location.pathname);
+})();
+</script>
+</body>
+</html>
