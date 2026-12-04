@@ -11,7 +11,7 @@
 <main>
 <nav><a href="index.html">ScreenDeal</a><a href="konto-loeschen.html">Konto löschen</a><a href="impressum.html">Impressum</a></nav>
 <h1>Datenschutzerklärung für ScreenDeal</h1>
-<p class="meta">Fassung 3 · Stand: 30.11.2026 · gilt für die Android-App ScreenDeal (Eltern-App und Kind-Gerät) und diese Website</p>
+<p class="meta">Fassung 4 · Stand: 04.12.2026 · gilt für die Android-App ScreenDeal (Eltern-App und Kind-Gerät) und diese Website</p>
 
 <div class="box">
 <p><strong>Das Wichtigste in Kürze</strong></p>
@@ -107,7 +107,7 @@ Telefon: 0172 9640279</p>
 <li><strong>Installierte Apps:</strong> Name, Paketname und App-Symbol der startbaren Apps sowie die Angabe, ob eine App beliebige Internetseiten öffnen kann (Browser; dient der Warnung vor „Immer erlaubt“ und der Meldung „Neuer Browser installiert“) (bei Änderung, sonst etwa alle 6 Stunden).</li>
 <li><strong>Zuletzt genutzte App:</strong> Name der zuletzt im Vordergrund genutzten App mit Zeitpunkt (gespeichert wird nur der jeweils letzte Wert). Die Eltern-App zeigt z. B. „zuletzt: YouTube · vor 12 min“.</li>
 <li><strong>Sperrversuche:</strong> wann eine gesperrte App geöffnet wurde (App, Grund, Uhrzeit).</li>
-<li><strong>Zustand des Schutzes:</strong> ob alle nötigen Rechte erteilt sind, App-Version, letzter Abgleich, ob Webfilter, Benachrichtigungszugriff oder Erweiterter Schutz laufen, ob die Information für das Kind bestätigt wurde.</li>
+<li><strong>Zustand des Schutzes:</strong> ob alle nötigen Rechte erteilt sind, App-Version, letzter Abgleich, ob Webfilter (bzw. „Privates DNS“), Benachrichtigungszugriff oder Erweiterter Schutz laufen, ob die Information für das Kind bestätigt wurde.</li>
 <li><strong>Ereignisse und Meldungen:</strong> Zeit bald bzw. aufgebraucht, Beginn einer Sperre, fehlende oder wiederhergestellte Rechte, Neustart des Schutzdienstes, Mehrnutzung ohne Internet sowie mögliche Umgehungsversuche: entzogene Rechte, gewaltsam beendete App, von Hand verstellte Uhrzeit (auch nachträglich als Abweichung der Geräteuhr von der Serverzeit erkannt, mit Größe der Abweichung), vorausdatierte Android-Nutzungsstatistik, eingeschaltetes USB- oder WLAN-Debugging, Apps aus unbekannten Quellen, Versuche, Apps zu installieren oder zu löschen, Wechsel in ein anderes Nutzerprofil (mit Dauer), neu installierte Browser (mit Name), verbundener zweiter Bildschirm (mit Name, z. B. HDMI oder Übertragung), zusätzliche Profile auf dem Gerät (Anzahl), länger eingeschalteter Flugmodus bei gleichzeitiger Nutzung (mit Dauer), wiederholte Versuche, dieselbe gesperrte App in kurzer Zeit zu öffnen (App und Anzahl), längere Funkstille, Zeiten ohne laufenden Schutz.</li>
 <li><strong>Handlungen mit Eltern-PIN am Kind-Gerät:</strong> Wird am Kind-Gerät mit der Eltern-PIN ScreenDeal vorübergehend ausgeschaltet, Zeit hinzugefügt, die Einstellungen freigegeben oder eine Manipulationssperre aufgehoben, melden wir das mit Zeitpunkt an die Eltern. Ebenso, wenn die PIN mehrfach falsch eingegeben wurde.</li>
 <li><strong>Wünsche und Aufgaben:</strong> Wünsche nach mehr Zeit oder nach Freigabe einer App oder Webseite (mit einer kurzen Notiz des Kindes), gemeldete Aufgaben und Erinnerungen, eingelöste Zeitgutscheine, Zusatzzeiten.</li>
@@ -144,13 +144,11 @@ Telefon: 0172 9640279</p>
 <p>ScreenDeal verwendet keine Werbe-ID und keine Standortrechte.</p>
 
 <h2>9. Webfilter (optional)</h2>
-<p>Schaltest du den Webfilter ein, richtet ScreenDeal auf dem Kind-Gerät nach einer eigenen Information für dein Kind und der Zustimmung im Android-Dialog ein lokales VPN ein. Durch dieses VPN läuft nur die Namensauflösung (DNS), nicht der übrige Internetverkehr.</p>
+<p>Schaltest du den Webfilter ein, zeigt ScreenDeal auf dem Kind-Gerät eine Anleitung, um in den Android-Einstellungen „Privates DNS“ auf den Jugendschutz-Dienst DNS4EU Kinderschutz (child.joindns4.eu) zu stellen. ScreenDeal selbst leitet dabei keinen Datenverkehr um.</p>
 <ul>
-<li><strong>DNS-Dienst:</strong> Erlaubte Seitennamen werden verschlüsselt an einen DNS-Dienst geschickt, damit sie gefunden werden – standardmäßig DNS4EU mit Jugendschutz (EU) (betrieben von der Whalebone s.r.o., Brno, Tschechien, für ein von der EU gefördertes Konsortium), oder ein von dir eingetragener anderer DNS-over-HTTPS-Dienst. Dieser Dienst erhält dabei Seitennamen und die IP-Adresse des Geräts. Für die Verarbeitung durch einen von dir gewählten Dienst gelten dessen Datenschutzbestimmungen.</li>
-<li><strong>Was nicht gespeichert wird:</strong> ScreenDeal speichert die aufgerufenen Seiten nicht und sendet sie weder an uns noch an dich.</li>
-<li><strong>Freigabewünsche:</strong> Wünscht sich dein Kind die Freigabe einer gesperrten Seite, geht deren Name an dich.</li>
-<li><strong>„Gesperrte Versuche anzeigen“</strong> (Standard: aus): Dann erhältst du die Namen gesperrter Seiten (nur Hauptadresse, höchstens 20 je Tag und Gerät).</li>
-<li><strong>Stichwörter</strong> (Standard: keine): Von dir eingetragene Wörter speichern wir bei deinem Konto und geben sie an die Geräte des Kindes. Das Gerät sperrt Seitennamen, die ein Stichwort enthalten; der Vergleich findet nur auf dem Gerät statt.</li>
+<li><strong>DNS-Dienst:</strong> Android schickt dann die Namen aller aufgerufenen Seiten verschlüsselt direkt an DNS4EU (betrieben von der Whalebone s.r.o., Brno, Tschechien, für ein von der EU gefördertes Konsortium). DNS4EU erhält dabei Seitennamen und die IP-Adresse des Geräts. ScreenDeal sieht diese Anfragen nicht.</li>
+<li><strong>Prüfung:</strong> ScreenDeal liest auf dem Gerät nur, ob „Privates DNS“ auf diesen Dienst gestellt ist, und meldet dir „gesetzt / nicht gesetzt“ (Gerätezustand). Ist es nicht gesetzt, ist das Gerät gesperrt.</li>
+<li><strong>Stichwörter</strong> (Standard: keine): Von dir eingetragene Wörter speichern wir bei deinem Konto und geben sie an die Geräte des Kindes. Sie wirken über „Auch in Suche und Adresse prüfen“.</li>
 <li><strong>„Auch in Suche und Adresse prüfen“</strong> (Standard: aus, nur mit Erweitertem Schutz): Hat dein Kind nach einer eigenen Information zugestimmt, liest eine zweite Bedienungshilfe („ScreenDeal Stichwörter“) nur den Text der Adresszeile von Chrome, Samsung Internet, Firefox und Edge (Adresse oder Suchbegriff, auch in privaten Tabs) und vergleicht ihn auf dem Gerät mit den Stichwörtern. Gespeichert oder übertragen wird dieser Text nicht. Bei einem Treffer erscheint der Sperrbildschirm, und du erhältst nur das getroffene Stichwort mit Uhrzeit (Geräte-Ereignis, Speicherdauer wie Abschnitt 18). Seiteninhalte, andere Apps und Eingaben liest ScreenDeal nicht. Fehlt die Zustimmung oder wird die Bedienungshilfe ausgeschaltet, sind diese vier Browser gesperrt, und du erhältst eine Meldung.</li>
 </ul>
 <p><strong>Rechtsgrundlage:</strong> wie Abschnitt 7.5.</p>
